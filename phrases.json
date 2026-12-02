@@ -944,6 +944,46 @@
       "id": 189,
       "he": "לפעמים כן, לפעמים לא",
       "fr": "Parfois oui, parfois non"
+    },
+    {
+      "id": 190,
+      "he": "בכל כפר יש בית כנסת",
+      "fr": "Dans chaque village, il y a une synagogue"
+    },
+    {
+      "id": 191,
+      "he": "הם טסו לישראל",
+      "fr": "Ils ont pris l'avion pour Israël"
+    },
+    {
+      "id": 192,
+      "he": "הרבה ילדים באו בלי הורים",
+      "fr": "Beaucoup d'enfants sont venus sans leurs parents"
+    },
+    {
+      "id": 193,
+      "he": "אני מחפשת חנייה",
+      "fr": "Je cherche une place de parking"
+    },
+    {
+      "id": 194,
+      "he": "בית הספר מצוין",
+      "fr": "L'école est excellente"
+    },
+    {
+      "id": 195,
+      "he": "בית הקפה נעים",
+      "fr": "Le café est agréable"
+    },
+    {
+      "id": 196,
+      "he": "איזו חנות יותר קרובה?",
+      "fr": "Quel magasin est le plus proche ?"
+    },
+    {
+      "id": 197,
+      "he": "חג שמח!",
+      "fr": "Joyeuse fête !"
     }
   ],
   "complexe": [
@@ -1596,6 +1636,26 @@
       "id": 131,
       "he": "אני מבקרת את המשפחה שלי בירושלים",
       "fr": "Je rends visite à ma famille à Jérusalem"
+    },
+    {
+      "id": 132,
+      "he": "במבצע משה ובמבצע שלמה באו לישראל 22 אלף יהודים מאתיופיה",
+      "fr": "Avec les opérations Moïse et Salomon, 22 000 Juifs d'Éthiopie sont venus en Israël"
+    },
+    {
+      "id": 133,
+      "he": "הם רוצים להיות ישראלים, להרגיש בבית",
+      "fr": "Ils veulent être israéliens, se sentir chez eux"
+    },
+    {
+      "id": 134,
+      "he": "יש פה גם קניון מודרני ושוק ירקות קטן",
+      "fr": "Il y a aussi un centre commercial moderne et un petit marché aux légumes"
+    },
+    {
+      "id": 135,
+      "he": "אני אוהבת את עוגות השוקולד של אמא שלי",
+      "fr": "J'aime les gâteaux au chocolat de ma mère"
     }
   ]
 }
